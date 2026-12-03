@@ -1,0 +1,6 @@
+
+CREATE DATABASE dw_universidade;
+
+CREATE USER etl_user WITH PASSWORD 'TROQUE_ESTA_SENHA';
+
+GRANT CONNECT ON DATABASE dw_universidade TO etl_user;
